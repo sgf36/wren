@@ -171,7 +171,7 @@ jobs:
 
   ios:
     name: Build iOS
-    runs-on: macos-26
+    runs-on: xcode-27
     needs: [secrets, dart]
     steps:
       - uses: actions/checkout@v7
@@ -460,7 +460,7 @@ jobs:
   #   git tag v1.0.1 && git push origin v1.0.1
   testflight:
     name: TestFlight
-    runs-on: macos-26
+    runs-on: xcode-27
     needs: ios
     # `inputs.testflight` is a real boolean because the input is typed, so it is
     # used directly — comparing it to the string 'true' silently never matches.

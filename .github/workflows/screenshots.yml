@@ -53,8 +53,8 @@ env:
 jobs:
   shoot:
     name: Take screenshots
-    # iOS 26 SDK, and the only runner with a simulator at all.
-    runs-on: macos-26
+    # Xcode 27, which Apple requires for uploads from April 2027.
+    runs-on: xcode-27
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7
