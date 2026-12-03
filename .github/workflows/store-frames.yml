@@ -23,7 +23,7 @@ permissions:
 
 jobs:
   frames:
-    runs-on: macos-26
+    runs-on: xcode-27
     # 17 locales at ~2.3 min each overran 40 (12 Oct 2026).
     timeout-minutes: 90
     steps:
