@@ -54,9 +54,11 @@ if ($email) {
 $client = htmlspecialchars(config()['google_client_id'] ?? '');
 $nonce = htmlspecialchars(login_nonce());
 header("Content-Security-Policy: default-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; "
-    . "style-src 'self' https://accounts.google.com/gsi/style; frame-src https://accounts.google.com/gsi/; "
-    . "connect-src 'self' https://accounts.google.com/gsi/; img-src 'self'; form-action 'none'; "
+    . "style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; frame-src https://accounts.google.com/gsi/; "
+    . "connect-src 'self' https://accounts.google.com/gsi/; img-src 'self' data:; form-action 'none'; "
     . "frame-ancestors 'none'; base-uri 'none'");
+// 'unsafe-inline' styles on the SIGN-IN page only: Google's button sets inline style
+// attributes, and without them it draws a page-sized logo. Scripts stay locked down.
 // Sign in with Google's popup needs to talk back to this window.
 header('Cross-Origin-Opener-Policy: same-origin-allow-popups');
 ?>
