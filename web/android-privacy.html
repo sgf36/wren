@@ -144,7 +144,7 @@
 
 
 
-    <p class="updated">Last updated 9 October 2026</p>
+    <p class="updated">Last updated 22 December 2026</p>
 
 
 
@@ -164,11 +164,11 @@
 
 
 
-    <p><strong>The app</strong> has no accounts, and no analytics that identify you: it counts anonymously which steps people reach, with nothing that identifies you or your phone. Your screenshots and any file you import are read on your phone and are never uploaded. Two things do reach a server Wren runs, and only when you ask: a complimentary access code, if you were given one and enter it; and the link to a reel or post, if you share one for Wren to read. That post is fetched, read and discarded — nothing about it is kept, not the video, not the words, not the place names.</p>
+    <p><strong>The app</strong> has no accounts, and includes neither Meta's nor TikTok's software. Your screenshots and any file you import are read on your phone and are never uploaded. Two things reach a server Wren runs, and only when you ask: a complimentary access code, if you were given one and enter it; and the link to a reel or post, if you share one for Wren to read. That post is fetched and read for Wren by the outside services named below, and then discarded — nothing about it is kept, not the video, not the words, not the place names. What is kept is a record that your purchase, or this phone's free allowance, was used: an identifier for that purchase or a one-way fingerprint of the phone, and the time, with nothing that names you. The app also counts, anonymously, which steps people reach, with nothing that identifies you or your phone.</p>
 
 
 
-    <p><strong>This website</strong> is a separate matter: it uses Google Analytics, and only if you accept the notice on your first visit. Declining sets no cookies.</p>
+    <p><strong>This website</strong> is a separate matter: it uses Google Analytics and Microsoft Clarity, and only if you accept the notice on your first visit. Declining sets no cookies.</p>
     <p>Wren for iPhone and iPad, from the App Store, is covered by its own page: <a href="privacy.html">Privacy</a>.</p>
 
 
@@ -199,12 +199,7 @@
 
     <h2>What Wren collects</h2>
 
-    <p>Almost nothing, and only what you ask for. Two things reach a server
-    Wren runs, each of them only when you choose it: entering a complimentary
-    code sends that code and a random identifier for this installation, and
-    sharing a reel or a post sends its link along with proof that you bought the
-    feature. If you have not bought it, the first three posts you share are read free: to allow that, three per phone, Wren sends a one-way fingerprint of your phone's Android ID (a number Android gives each app, which does not change when you reinstall) and Google's confirmation that the request comes from the genuine Wren app. Only the fingerprint is kept, and only to count this phone's free reads. It is never used for advertising and never joined to anything else. Nothing else about you is collected, stored or shared. No account,
-    no sign-in, no analytics that identify you, no advertising identifier, no crash reporting.</p>
+    <p>Very little, and only what you ask for. Two things reach a server Wren runs, each of them only when you choose it: entering a complimentary code sends that code and a random identifier for this installation, and sharing a reel or a post sends its link along with proof that you bought the feature, and an identifier for that purchase is kept to count how many posts it has read. If you have not bought it, the first three posts you share are read free: to allow that, three per phone, Wren sends a one-way fingerprint of your phone's Android ID (a number Android gives each app, which does not change when you reinstall) and Google's confirmation that the request comes from the genuine Wren app. Only the fingerprint is kept, with the time of each free read, and only to count this phone's free reads. None of this is ever used for advertising or joined to anything else. Nothing else about you is collected, stored or shared. No account, no sign-in, no analytics that identify you, no advertising identifier, no crash reporting.</p>
 
     <p>Separately, the app sends anonymous counts of the steps people reach, described under <em>Anonymous usage counts</em>; they carry nothing that identifies you or your phone. Apart from those, if you do neither, Wren never contacts a server of its own at all.</p>
 
@@ -214,10 +209,7 @@
 
     <h2>Your screenshots, and files you import</h2>
 
-    <p>Read on the phone and never uploaded. The text recognition runs from a
-    model inside the app itself, so reading a screenshot works with the network
-    switched off and the image never leaves your device. The same holds for a
-    CSV, GPX, KML or Takeout export you import.</p>
+    <p>Read on the phone and never uploaded. The text recognition runs from a model inside the app itself, so reading a screenshot works with the network switched off and the image never leaves your device. The same holds for a CSV, KML, KMZ, GPX or GeoJSON file, or a Google Takeout export, that you import.</p>
 
   </section>
 
@@ -225,7 +217,7 @@
 
     <h2>What leaves your device, and where it goes</h2>
 
-    <p>Four things, and none of them is a screenshot.</p>
+    <p>Five things, and none of them is a screenshot.</p>
 
     <p>The first is <strong>the name of a place, and the city you confirmed it
     is in</strong>. Turning "Dishoom Shoreditch" into a coordinate means asking
@@ -238,9 +230,7 @@
     phone is — there is no location permission, deliberately. It only asks where
     a named place is.</p>
 
-    <p>The second is a complimentary code and a random identifier, described
-    next. The third is the address of a reel or post you choose to share,
-    described after that. If you have not bought the feature, a one-way fingerprint of your phone goes with the first three posts you share, so that they can be read free, three per phone; that is described there too. The fourth is the anonymous step counts described under <em>Anonymous usage counts</em>.</p>
+    <p>The second is a complimentary code and a random identifier, described next. The third is the address of a reel or post you choose to share, described after that. If you have not bought the feature, a one-way fingerprint of your phone goes with the first three posts you share, so that they can be read free, three per phone; that is described there too. The fourth is the anonymous step counts described under <em>Anonymous usage counts</em>. The fifth happens only if you paste an Apple Maps guide link: Wren asks Apple where the link points, then sends the place identifiers in it, and nothing else, to Wren's server, which reads each place's name from Apple's public place pages and keeps nothing.</p>
 
   </section>
 
@@ -255,11 +245,7 @@
     again — which is the whole reason a server is involved, since a phone has no
     way of knowing a code has already been used on a different phone.</p>
 
-    <p>The identifier is generated by Wren and derived from nothing: not your
-    Android ID, not the advertising identifier, nothing about the hardware or
-    your account. It identifies this installation and nothing beyond it.
-    Uninstalling the app removes it, so a fresh install is a fresh
-    identifier.</p>
+    <p>The identifier is generated by Wren and derived from nothing: not your Android ID, not the advertising identifier, nothing about the hardware or your account. It identifies this installation and nothing beyond it. Uninstalling the app removes it, so a fresh install is normally a fresh identifier, although Android's own backup can restore it to a reinstall.</p>
 
     <p>A small number of codes also grant administrative access to the
     developer's own code console. Only those are re-confirmed with the server,
@@ -275,8 +261,8 @@
   </section>
   <section>
     <h2>Anonymous usage counts</h2>
-    <p>From version 2.1.9, the app tells a server Wren runs when you reach certain steps: opening Wren for the first time, starting an import, reading a post, seeing a purchase sheet, tapping a buy button, the purchase completing or not, and saving a guide. Each message names the step, which kind it was where that matters (which product, for example), whether the phone is an Android phone or an iPhone, the app's version and the language it is showing.</p>
-    <p><strong>Nothing identifies you or your phone.</strong> There is no identifier of any kind, nothing is stored on your phone to recognise it again, and the server keeps only a running total for each step and day — not the individual messages, and not the IP address they came from. The developer uses the totals to see where people stop before buying, which is the only reason they exist. They are not shared with anyone and are not used for advertising.</p>
+    <p>From version 2.1.9, the app tells a server Wren runs — the one that serves this website — when you reach certain steps: opening Wren for the first time, starting and finishing an import, reading a post, tapping to make a guide or send places, turning back at a question on the way, seeing a purchase sheet, tapping a buy button or Restore, the purchase completing or not, closing the sheet or choosing the free number of places instead, and saving a guide. Each message names the step, which kind it was where that matters (which product, for example), whether the phone is an iPhone or an Android phone, the app's version and the language it is showing.</p>
+    <p><strong>Nothing identifies you or your phone.</strong> There is no identifier of any kind, nothing is stored on your phone to recognise it again, and Wren keeps only a running total for each step and day — not the individual messages, and not the IP address they came from. (The hosting provider's ordinary access logs, described under <em>This website</em>, cover these requests as they cover any visit to the site.) The developer uses the totals to see where people stop before buying, which is the only reason they exist. They are not shared with anyone and are not used for advertising.</p>
   </section>
 
 <section>
@@ -304,18 +290,9 @@
     phone then looks those names up exactly as it looks up a name read off a
     screenshot.</p>
 
-    <p>One row is written, and it records only that one purchase spent one unit
-    of its monthly allowance. It says nothing about what was read. The allowance
-    exists because each reading costs money to serve, and counting it is the
-    only reason anything is kept at all.</p>
+    <p>Each post read writes one row: the purchase token or code it was read under — or, for a free read, the phone's fingerprint — and the time. It says nothing about what was read. For a purchase, one more row records which product it is and when Google last confirmed it, so that Google need not be asked again for every post. The allowance exists because each reading costs money to serve, and counting it is the only reason anything is kept at all. These rows are not deleted on a schedule.</p>
 
-    <p>Two other companies are involved in that moment and neither is told who
-    you are. A service called ScrapeCreators fetches the post from the platform
-    it is on, and may hold its own copy of what it fetched for a short time so
-    that the same public post is not fetched twice. Google's Vertex AI runs the
-    model that reads it; Google states that data sent to Vertex AI is not used
-    to train its models. Wren is not affiliated with Instagram, TikTok or
-    YouTube, and only ever asks for a post you have chosen to share.</p>
+    <p>Other companies are involved in that moment, and none of them is told who you are. Cloudflare runs the server, at wren-reels.sgf36.workers.dev, as a data processor. A service called ScrapeCreators looks up an Instagram or TikTok post on the platform it is on — its caption, and where its video or pictures are — and supplies a YouTube video's transcript; it may hold its own copy of what it fetched for a short time, so that the same public post is not fetched twice. When the caption is not enough, the server downloads the video or pictures itself. A YouTube video's title and description come from Google's YouTube Data API. Google's Vertex AI runs the model that reads the post; a video too large to send in one request is put in Google Cloud Storage for that reading and deleted as soon as it is done. Google states that data sent to Vertex AI is not used to train its models. The one exception to the paragraph above: if a post cannot be fetched or read, its address may be written to the server's error log, which is kept for a limited period under Cloudflare's own retention. How long each of these companies keeps anything is set by its own policy, not this one. Wren is not affiliated with Instagram, TikTok or YouTube, and only ever asks for a post you have chosen to share.</p>
 
   </section>
 
@@ -338,11 +315,7 @@
 
     <h2>Permissions</h2>
 
-    <p>Two. Internet access, needed for the place lookup, for reading a post
-    you share, and for a code if you enter one; and the billing permission
-    Google Play requires of any app that sells something. No location, no
-    camera, no contacts, and no access to files beyond the ones you hand it
-    through the system picker.</p>
+    <p>Two. Internet access, needed for the place lookup, for reading a post or a guide link you share, for the step counts, and for a code if you enter one; and the billing permission Google Play requires of any app that sells something. No location, no camera, no contacts, and no access to files beyond the ones you hand it through the system picker.</p>
 
   </section>
 
@@ -350,9 +323,7 @@
 
     <h2>What is stored on your device</h2>
 
-    <p>If you redeemed a complimentary code, the signed reply confirming it.
-    This is what lets Wren check your access offline. And the list of places you
-    are working on, until you publish or clear it.</p>
+    <p>Which of Wren's one-time purchases you have bought, and, for a purchase that reads posts, Google Play's purchase token, which is sent as proof when you share a post. If you redeemed a complimentary code, the signed reply confirming it — this is what lets Wren check your access offline — and the random identifier that went with it. Whether the welcome screen has been shown, and when Wren last asked you to rate it. The list of places you are working on is held only while Wren is open, and is not saved.</p>
 
     <p>These are ordinary app storage on your phone, covered by your device's
     own encryption. Deleting Wren deletes them.</p>
@@ -367,7 +338,7 @@
 
 
 
-    <p>Wren does not connect to Instagram, TikTok or any other service. It has no access to your accounts on them and does not read, scrape or download anything from them. It only reads screenshots you have taken and chosen to share with it.</p>
+    <p>Wren has no access to your accounts on Instagram, TikTok, YouTube or any other service, never signs in to them, and does not browse or collect anything from them on its own. It reads a post from one of them only when you share or paste that post's link, and then only through Wren's server, as described under <em>A reel or post you share</em>. Otherwise it reads only the screenshots and files you choose to give it.</p>
 
 
 
@@ -381,7 +352,7 @@
 
 
 
-    <p>Wren is not directed at children and collects no personal data from anyone, of any age.</p>
+    <p>Wren is not directed at children. If you know of a child under 13 using Wren, tell us at the address above.</p>
 
 
 
@@ -399,7 +370,7 @@
 
 
 
-    <p>If you have never entered a complimentary code, Wren holds nothing at all about you, so in practice there is nothing to access, correct or erase. If you have, the one record is the code you used and the random device identifier that came with it, kept so the code cannot be used again. Write to the address above and it will be deleted, or sent to you, within one month. Deleting it releases the code for someone else.</p>
+    <p>Wren holds very little, and none of it carries your name, your email address or anything else that says who you are. If you entered a complimentary code, it holds the code and the random identifier that came with it, kept so the code cannot be used again. If you have had a post read, it holds the Google Play purchase token or code it was read under — or, for a free read, this phone's fingerprint — with the time of each read and, for a purchase, which product it is and when it was last confirmed. None of these is deleted on a schedule. Write to the address above and they will be deleted, or sent to you, within one month; because they carry nothing that names you, Wren may need to ask you for details that let it find yours. Deleting a code record releases the code for someone else.</p>
 
 
 
