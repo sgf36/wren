@@ -35,7 +35,7 @@
 
 
 
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=20261222">
 
 
 
@@ -207,7 +207,13 @@
 
     <p class="tagline">ایک چھوٹی سی چڑیا نے مجھے بتایا۔</p>
 
-    <p class="get-app"><a href="https://apps.apple.com/app/apple-store/id6802053382?pt=129201947&amp;ct=site-wren-hero&amp;mt=8"><img class="badge" src="../badge-appstore-en.svg" width="120" height="40" alt="App Store سے ڈاؤن لوڈ کریں"></a></p>
+    <div class="get-app">
+      <span class="label">ایپ حاصل کریں</span>
+      <ul id="store-status" class="store-grid" data-label-listed="دستیاب" data-label-not-listed="ابھی فہرست میں نہیں" data-label-version="ورژن {version}" data-label-error="ابھی جانچ نہیں ہو سکی">
+        <li class="store-card" data-store="apple"><p class="store-name">iPhone اور iPad</p><p class="store-meta" aria-live="polite"></p><a class="store-badge" href="https://apps.apple.com/app/apple-store/id6802053382?pt=129201947&amp;ct=site-wren-hero&amp;mt=8"><img class="badge" src="../badge-appstore-en.svg" width="120" height="40" alt="App Store سے ڈاؤن لوڈ کریں"></a></li>
+        <li class="store-card" data-store="play"><p class="store-name">Android</p><p class="store-meta" aria-live="polite"></p><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.spencerfields.littlebird&amp;referrer=utm_source%3Dwren-site%26utm_medium%3Dweb%26utm_campaign%3Dsite-wren-hero"><img class="badge" src="../badge-googleplay-ur.png" width="134" height="40" alt="Google Play سے حاصل کریں"></a></li>
+      </ul>
+    </div>
 
 
 
@@ -442,7 +448,7 @@
 
 
 
-    <p><strong>Wren اب App Store پر دستیاب ہے۔</strong> ڈاؤن لوڈ کرنا مفت ہے، اور اسے iOS 18 یا اس کے بعد کے ورژن کی ضرورت ہے۔ <a href="apps.html">ایپس کا صفحہ</a> میں لنک موجود ہے، اور یہ بھی کہ Android کا کام کہاں تک پہنچا ہے۔</p>
+    <p><strong>Wren اب App Store اور Google Play پر دستیاب ہے۔</strong> ڈاؤن لوڈ کرنا مفت ہے۔ iPhone اور iPad پر اسے iOS 18 یا اس کے بعد کے ورژن کی ضرورت ہے۔ <a href="apps.html">ایپس کے صفحے</a> پر دونوں لنک موجود ہیں۔</p>
 
 
 
@@ -457,10 +463,9 @@
   </div>
 
   <div class="status">
-    <span class="label">Android کے لیے جلد آ رہا ہے</span>
+    <span class="label">Android پر</span>
 
-    <p><strong>Play Store کے لیے ایک Android ورژن تیار کیا جا رہا ہے۔</strong> یہ ابھی
-    جاری نہیں ہوا، اور جب ہو گا تو یہ صفحہ یہ بتائے گا۔</p>
+    <p><strong>Android کے لیے Wren اب Google Play پر دستیاب ہے۔</strong> <a href="https://play.google.com/store/apps/details?id=com.spencerfields.littlebird&amp;referrer=utm_source%3Dwren-site%26utm_medium%3Dweb%26utm_campaign%3Dsite-wren-android">Google Play سے Wren حاصل کریں</a> — ڈاؤن لوڈ کرنا مفت ہے۔</p>
 
     <p>اینڈرائیڈ میں Apple Maps کے guide جیسی کوئی چیز نہیں ہے، اس لیے یہ اینڈرائیڈ کے اپنے انداز میں کام کرتا ہے: Wren وہی اسکرین شاٹس، فائلیں اور لنکس پڑھتا ہے، آپ کے ساتھ مل کر places کی جانچ کرتا ہے، اور پھر تیار فہرست اس میپ ایپ کے حوالے کر دیتا ہے جو آپ واقعی استعمال کرتے ہیں۔ Organic Maps، OsmAnd اور Locus Map اسے براہِ راست قبول کر لیتے ہیں — تینوں کی ایک ڈیوائس پر تصدیق کی جا چکی ہے۔ Gaia GPS اور Mapy.com بھی اسے قبول کرتے ہیں، بس ان میں سائن ان ہونا ضروری ہے، اور کوئی بھی دوسری ایپ جو عام place فائل پڑھ سکتی ہو، اینڈرائیڈ کے شیئر شیٹ کے ذریعے بس ایک ٹیپ کی دوری پر ہے۔</p>
 
@@ -477,19 +482,12 @@
 
 
 
-  <footer><span>Wren</span>
-
-
-
-    <span>یہ بھی یہاں بنایا گیا: <a href="https://easy-post.spencerfields.com">Easy-Post</a> · <a href="https://dawnlist.spencerfields.com">Dawnlist</a></span>
-
-
-
-    <span><a href="https://github.com/sgf36/wren">GitHub پر سورس</a></span>
-
-    <span>یو کے انفارمیشن کمشنر آفس کے ساتھ بطور ڈیٹا کنٹرولر رجسٹرڈ</span>
-
-    <span>© 2026 Spencer Fields</span></footer>
+  <footer class="site-foot">
+    <div class="foot-col foot-brand"><p class="foot-name">Wren</p><p>یو کے انفارمیشن کمشنر آفس کے ساتھ بطور ڈیٹا کنٹرولر رجسٹرڈ</p><p class="foot-copy">© 2026 Spencer Fields</p></div>
+    <nav class="foot-col" aria-label="Wren"><h2>Wren</h2><ul><li><a href="apps.html">ایپس</a></li><li><a href="support.html">مدد</a></li><li><a href="privacy.html">رازداری</a></li><li><a href="android-privacy.html">Android کے لیے پرائیویسی</a></li><li><a href="terms.html">شرائط</a></li><li><a href="https://github.com/sgf36/wren">GitHub پر سورس</a></li></ul></nav>
+    <nav class="foot-col" aria-label="ایپ حاصل کریں"><h2>ایپ حاصل کریں</h2><ul><li data-foot-store="apple"><a href="https://apps.apple.com/app/apple-store/id6802053382?pt=129201947&amp;ct=site-wren-footer&amp;mt=8">App Store</a></li><li data-foot-store="play"><a href="https://play.google.com/store/apps/details?id=com.spencerfields.littlebird&amp;referrer=utm_source%3Dwren-site%26utm_medium%3Dweb%26utm_campaign%3Dsite-wren-footer">Google Play</a></li></ul></nav>
+    <nav class="foot-col" aria-label="یہ بھی یہاں بنایا گیا"><h2>یہ بھی یہاں بنایا گیا</h2><ul data-sf-apps><li><a href="https://easy-post.spencerfields.com/?utm_source=wren.spencerfields.com&amp;utm_medium=footer&amp;utm_campaign=sf-apps-footer">Easy-Post</a></li><li><a href="https://ivemoved.spencerfields.com/?utm_source=wren.spencerfields.com&amp;utm_medium=footer&amp;utm_campaign=sf-apps-footer">I&#x27;ve Moved</a></li><li><a href="https://dawnlist.spencerfields.com/?utm_source=wren.spencerfields.com&amp;utm_medium=footer&amp;utm_campaign=sf-apps-footer">Dawnlist</a></li></ul></nav>
+  </footer>
 
 
 
@@ -501,7 +499,9 @@
 
 
 
+<script src="../store-status.js?v=20261222" defer></script>
 <script src="../analytics.js" defer></script>
+<script src="https://software.spencerfields.com/apps-footer.php" defer></script>
 
 
 

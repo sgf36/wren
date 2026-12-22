@@ -35,7 +35,7 @@
 
 
 
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=20261222">
 
 
 
@@ -207,7 +207,13 @@
 
     <p class="tagline">Un pajarito me lo contó.</p>
 
-    <p class="get-app"><a href="https://apps.apple.com/app/apple-store/id6802053382?pt=129201947&amp;ct=site-wren-hero&amp;mt=8"><img class="badge" src="../badge-appstore-es.svg" width="120" height="40" alt="Descargar en App Store"></a></p>
+    <div class="get-app">
+      <span class="label">Obtenga la app</span>
+      <ul id="store-status" class="store-grid" data-label-listed="Disponible" data-label-not-listed="Aún no disponible" data-label-version="Versión {version}" data-label-error="No se pudo comprobar ahora">
+        <li class="store-card" data-store="apple"><p class="store-name">iPhone y iPad</p><p class="store-meta" aria-live="polite"></p><a class="store-badge" href="https://apps.apple.com/app/apple-store/id6802053382?pt=129201947&amp;ct=site-wren-hero&amp;mt=8"><img class="badge" src="../badge-appstore-es.svg" width="120" height="40" alt="Descargar en App Store"></a></li>
+        <li class="store-card" data-store="play"><p class="store-name">Android</p><p class="store-meta" aria-live="polite"></p><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.spencerfields.littlebird&amp;referrer=utm_source%3Dwren-site%26utm_medium%3Dweb%26utm_campaign%3Dsite-wren-hero"><img class="badge" src="../badge-googleplay-es.png" width="135" height="40" alt="Disponible en Google Play"></a></li>
+      </ul>
+    </div>
 
 
 
@@ -442,7 +448,7 @@
 
 
 
-    <p><strong>Wren está en la App Store.</strong> Es gratis de descargar, y necesita iOS 18 o posterior. <a href="apps.html">La página de aplicaciones</a> tiene el enlace, y el estado de Android.</p>
+    <p><strong>Wren está en la App Store y en Google Play.</strong> Es gratis de descargar. En iPhone y iPad necesita iOS 18 o posterior. <a href="apps.html">La página de aplicaciones</a> tiene los dos enlaces.</p>
 
 
 
@@ -457,9 +463,9 @@
   </div>
 
   <div class="status">
-    <span class="label">Próximamente en Android</span>
+    <span class="label">En Android</span>
 
-    <p><strong>Se está desarrollando una versión para Android, destinada a la Play Store.</strong> Aún no se ha publicado, y esta página lo indicará cuando esté disponible.</p>
+    <p><strong>Wren para Android está en Google Play.</strong> <a href="https://play.google.com/store/apps/details?id=com.spencerfields.littlebird&amp;referrer=utm_source%3Dwren-site%26utm_medium%3Dweb%26utm_campaign%3Dsite-wren-android">Consiga Wren en Google Play</a>: gratis para descargar.</p>
 
     <p>Android no tiene un equivalente a un Guide de Apple Maps, así que funciona como funciona Android: Wren lee las mismas capturas de pantalla, archivos y enlaces, comprueba los lugares con usted y, después, entrega la lista terminada a la aplicación de mapas que realmente usa. Organic Maps, OsmAnd y Locus Map la aceptan directamente — las tres verificadas en un dispositivo. Gaia GPS y Mapy.com también la aceptan, una vez que ha iniciado sesión en ellas, y cualquier otra aplicación que lea un archivo de lugares estándar está a un toque de distancia a través del panel para compartir de Android.</p>
 
@@ -473,19 +479,12 @@
 
 
 
-  <footer><span>Wren</span>
-
-
-
-    <span>También creado aquí: <a href="https://easy-post.spencerfields.com">Easy-Post</a> · <a href="https://dawnlist.spencerfields.com">Dawnlist</a></span>
-
-
-
-    <span><a href="https://github.com/sgf36/wren">Código fuente en GitHub</a></span>
-
-    <span>Registrado ante la Information Commissioner's Office del Reino Unido como responsable del tratamiento de datos</span>
-
-    <span>© 2026 Spencer Fields</span></footer>
+  <footer class="site-foot">
+    <div class="foot-col foot-brand"><p class="foot-name">Wren</p><p>Registrado ante la Information Commissioner's Office del Reino Unido como responsable del tratamiento de datos</p><p class="foot-copy">© 2026 Spencer Fields</p></div>
+    <nav class="foot-col" aria-label="Wren"><h2>Wren</h2><ul><li><a href="apps.html">Aplicaciones</a></li><li><a href="support.html">Soporte</a></li><li><a href="privacy.html">Privacidad</a></li><li><a href="android-privacy.html">Privacidad para Android</a></li><li><a href="terms.html">Términos</a></li><li><a href="https://github.com/sgf36/wren">Código fuente en GitHub</a></li></ul></nav>
+    <nav class="foot-col" aria-label="Obtenga la app"><h2>Obtenga la app</h2><ul><li data-foot-store="apple"><a href="https://apps.apple.com/app/apple-store/id6802053382?pt=129201947&amp;ct=site-wren-footer&amp;mt=8">App Store</a></li><li data-foot-store="play"><a href="https://play.google.com/store/apps/details?id=com.spencerfields.littlebird&amp;referrer=utm_source%3Dwren-site%26utm_medium%3Dweb%26utm_campaign%3Dsite-wren-footer">Google Play</a></li></ul></nav>
+    <nav class="foot-col" aria-label="También creado aquí"><h2>También creado aquí</h2><ul data-sf-apps><li><a href="https://easy-post.spencerfields.com/?utm_source=wren.spencerfields.com&amp;utm_medium=footer&amp;utm_campaign=sf-apps-footer">Easy-Post</a></li><li><a href="https://ivemoved.spencerfields.com/?utm_source=wren.spencerfields.com&amp;utm_medium=footer&amp;utm_campaign=sf-apps-footer">I&#x27;ve Moved</a></li><li><a href="https://dawnlist.spencerfields.com/?utm_source=wren.spencerfields.com&amp;utm_medium=footer&amp;utm_campaign=sf-apps-footer">Dawnlist</a></li></ul></nav>
+  </footer>
 
 
 
@@ -497,7 +496,9 @@
 
 
 
+<script src="../store-status.js?v=20261222" defer></script>
 <script src="../analytics.js" defer></script>
+<script src="https://software.spencerfields.com/apps-footer.php" defer></script>
 
 
 

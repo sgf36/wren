@@ -35,7 +35,7 @@
 
 
 
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=20261222">
 
 
 
@@ -207,7 +207,13 @@
 
     <p class="tagline">Сорока на хвосте принесла.</p>
 
-    <p class="get-app"><a href="https://apps.apple.com/app/apple-store/id6802053382?pt=129201947&amp;ct=site-wren-hero&amp;mt=8"><img class="badge" src="../badge-appstore-ru.svg" width="120" height="40" alt="Загрузить в App Store"></a></p>
+    <div class="get-app">
+      <span class="label">Скачать приложение</span>
+      <ul id="store-status" class="store-grid" data-label-listed="Доступно" data-label-not-listed="Пока нет в магазине" data-label-version="Версия {version}" data-label-error="Сейчас не удалось проверить">
+        <li class="store-card" data-store="apple"><p class="store-name">iPhone и iPad</p><p class="store-meta" aria-live="polite"></p><a class="store-badge" href="https://apps.apple.com/app/apple-store/id6802053382?pt=129201947&amp;ct=site-wren-hero&amp;mt=8"><img class="badge" src="../badge-appstore-ru.svg" width="120" height="40" alt="Загрузить в App Store"></a></li>
+        <li class="store-card" data-store="play"><p class="store-name">Android</p><p class="store-meta" aria-live="polite"></p><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.spencerfields.littlebird&amp;referrer=utm_source%3Dwren-site%26utm_medium%3Dweb%26utm_campaign%3Dsite-wren-hero"><img class="badge" src="../badge-googleplay-ru.png" width="135" height="40" alt="Доступно в Google Play"></a></li>
+      </ul>
+    </div>
 
 
 
@@ -442,7 +448,7 @@
 
 
 
-    <p><strong>Wren доступен в App Store.</strong> Бесплатная загрузка, требуется iOS 18 или новее. На <a href="apps.html">странице приложений</a> есть ссылка и сведения о том, как обстоят дела с Android.</p>
+    <p><strong>Wren доступен в App Store и Google Play.</strong> Бесплатная загрузка. На iPhone и iPad требуется iOS 18 или новее. На <a href="apps.html">странице приложений</a> есть обе ссылки.</p>
 
 
 
@@ -457,10 +463,9 @@
   </div>
 
   <div class="status">
-    <span class="label">Скоро на Android</span>
+    <span class="label">На Android</span>
 
-    <p><strong>Версия для Android разрабатывается, для Play Store.</strong> Она ещё не
-    выпущена, и здесь будет указано, когда это произойдёт.</p>
+    <p><strong>Wren для Android доступен в Google Play.</strong> <a href="https://play.google.com/store/apps/details?id=com.spencerfields.littlebird&amp;referrer=utm_source%3Dwren-site%26utm_medium%3Dweb%26utm_campaign%3Dsite-wren-android">Скачать Wren в Google Play</a> — бесплатно.</p>
 
     <p>У Android нет аналога Apple Maps Guide, поэтому всё устроено так, как принято в Android: Wren считывает те же скриншоты, файлы и ссылки, проверяет места вместе с вами, а затем передаёт готовый список в то картографическое приложение, которым вы пользуетесь. Organic Maps, OsmAnd и Locus Map принимают его напрямую — все три проверены на устройстве. Gaia GPS и Mapy.com тоже принимают его, если вы вошли в них, а всё остальное, что умеет читать стандартный файл с местами, доступно в одно касание через меню «Поделиться» в Android.</p>
 
@@ -477,19 +482,12 @@
 
 
 
-  <footer><span>Wren</span>
-
-
-
-    <span>Также здесь: <a href="https://easy-post.spencerfields.com">Easy-Post</a> · <a href="https://dawnlist.spencerfields.com">Dawnlist</a></span>
-
-
-
-    <span><a href="https://github.com/sgf36/wren">Исходный код на GitHub</a></span>
-
-    <span>Зарегистрировано в качестве оператора данных в Информационном комиссариате Великобритании (ICO)</span>
-
-    <span>© 2026 Spencer Fields</span></footer>
+  <footer class="site-foot">
+    <div class="foot-col foot-brand"><p class="foot-name">Wren</p><p>Зарегистрировано в качестве оператора данных в Информационном комиссариате Великобритании (ICO)</p><p class="foot-copy">© 2026 Spencer Fields</p></div>
+    <nav class="foot-col" aria-label="Wren"><h2>Wren</h2><ul><li><a href="apps.html">Приложения</a></li><li><a href="support.html">Поддержка</a></li><li><a href="privacy.html">Конфиденциальность</a></li><li><a href="android-privacy.html">Конфиденциальность для Android</a></li><li><a href="terms.html">Условия</a></li><li><a href="https://github.com/sgf36/wren">Исходный код на GitHub</a></li></ul></nav>
+    <nav class="foot-col" aria-label="Скачать приложение"><h2>Скачать приложение</h2><ul><li data-foot-store="apple"><a href="https://apps.apple.com/app/apple-store/id6802053382?pt=129201947&amp;ct=site-wren-footer&amp;mt=8">App Store</a></li><li data-foot-store="play"><a href="https://play.google.com/store/apps/details?id=com.spencerfields.littlebird&amp;referrer=utm_source%3Dwren-site%26utm_medium%3Dweb%26utm_campaign%3Dsite-wren-footer">Google Play</a></li></ul></nav>
+    <nav class="foot-col" aria-label="Также здесь"><h2>Также здесь</h2><ul data-sf-apps><li><a href="https://easy-post.spencerfields.com/?utm_source=wren.spencerfields.com&amp;utm_medium=footer&amp;utm_campaign=sf-apps-footer">Easy-Post</a></li><li><a href="https://ivemoved.spencerfields.com/?utm_source=wren.spencerfields.com&amp;utm_medium=footer&amp;utm_campaign=sf-apps-footer">I&#x27;ve Moved</a></li><li><a href="https://dawnlist.spencerfields.com/?utm_source=wren.spencerfields.com&amp;utm_medium=footer&amp;utm_campaign=sf-apps-footer">Dawnlist</a></li></ul></nav>
+  </footer>
 
 
 
@@ -501,7 +499,9 @@
 
 
 
+<script src="../store-status.js?v=20261222" defer></script>
 <script src="../analytics.js" defer></script>
+<script src="https://software.spencerfields.com/apps-footer.php" defer></script>
 
 
 

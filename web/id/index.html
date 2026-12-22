@@ -35,7 +35,7 @@
 
 
 
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=20261222">
 
 
 
@@ -207,7 +207,13 @@
 
     <p class="tagline">Seekor burung kecil membocorkannya kepada saya.</p>
 
-    <p class="get-app"><a href="https://apps.apple.com/app/apple-store/id6802053382?pt=129201947&amp;ct=site-wren-hero&amp;mt=8"><img class="badge" src="../badge-appstore-id.svg" width="120" height="40" alt="Unduh di App Store"></a></p>
+    <div class="get-app">
+      <span class="label">Dapatkan aplikasinya</span>
+      <ul id="store-status" class="store-grid" data-label-listed="Tersedia" data-label-not-listed="Belum tersedia" data-label-version="Versi {version}" data-label-error="Tidak dapat dicek saat ini">
+        <li class="store-card" data-store="apple"><p class="store-name">iPhone dan iPad</p><p class="store-meta" aria-live="polite"></p><a class="store-badge" href="https://apps.apple.com/app/apple-store/id6802053382?pt=129201947&amp;ct=site-wren-hero&amp;mt=8"><img class="badge" src="../badge-appstore-id.svg" width="120" height="40" alt="Unduh di App Store"></a></li>
+        <li class="store-card" data-store="play"><p class="store-name">Android</p><p class="store-meta" aria-live="polite"></p><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.spencerfields.littlebird&amp;referrer=utm_source%3Dwren-site%26utm_medium%3Dweb%26utm_campaign%3Dsite-wren-hero"><img class="badge" src="../badge-googleplay-id.png" width="135" height="40" alt="Dapatkan di Google Play"></a></li>
+      </ul>
+    </div>
 
 
 
@@ -442,7 +448,7 @@
 
 
 
-    <p><strong>Wren tersedia di App Store.</strong> Gratis untuk diunduh, dan memerlukan iOS 18 atau yang lebih baru. <a href="apps.html">Halaman Apps</a> memuat tautannya, serta perkembangan versi Android.</p>
+    <p><strong>Wren tersedia di App Store dan Google Play.</strong> Gratis untuk diunduh. Di iPhone dan iPad, Wren memerlukan iOS 18 atau yang lebih baru. <a href="apps.html">Halaman Apps</a> memuat kedua tautannya.</p>
 
 
 
@@ -457,10 +463,9 @@
   </div>
 
   <div class="status">
-    <span class="label">Segera Hadir di Android</span>
+    <span class="label">Di Android</span>
 
-    <p><strong>Versi Android sedang dikembangkan, untuk Play Store.</strong> Versi ini
-    belum dirilis, dan halaman ini akan menyebutkannya begitu tersedia.</p>
+    <p><strong>Wren untuk Android tersedia di Google Play.</strong> <a href="https://play.google.com/store/apps/details?id=com.spencerfields.littlebird&amp;referrer=utm_source%3Dwren-site%26utm_medium%3Dweb%26utm_campaign%3Dsite-wren-android">Dapatkan Wren di Google Play</a> — gratis untuk diunduh.</p>
 
     <p>Android tidak memiliki padanan untuk Guide Apple Maps, jadi cara kerjanya mengikuti cara Android bekerja: Wren membaca tangkapan layar, berkas, dan tautan yang sama, memeriksa tempat-tempatnya bersama Anda, lalu menyerahkan daftar yang sudah jadi ke aplikasi peta yang benar-benar Anda gunakan. Organic Maps, OsmAnd, dan Locus Map dapat langsung menerimanya — ketiganya telah diverifikasi pada perangkat sungguhan. Gaia GPS dan Mapy.com juga dapat menerimanya, setelah Anda masuk ke akun masing-masing, dan aplikasi lain apa pun yang dapat membaca berkas tempat standar hanya berjarak satu ketukan melalui share sheet Android.</p>
 
@@ -477,19 +482,12 @@
 
 
 
-  <footer><span>Wren</span>
-
-
-
-    <span>Juga dibuat di sini: <a href="https://easy-post.spencerfields.com">Easy-Post</a> · <a href="https://dawnlist.spencerfields.com">Dawnlist</a></span>
-
-
-
-    <span><a href="https://github.com/sgf36/wren">Sumber di GitHub</a></span>
-
-    <span>Terdaftar pada UK Information Commissioner's Office sebagai pengendali data</span>
-
-    <span>© 2026 Spencer Fields</span></footer>
+  <footer class="site-foot">
+    <div class="foot-col foot-brand"><p class="foot-name">Wren</p><p>Terdaftar pada UK Information Commissioner's Office sebagai pengendali data</p><p class="foot-copy">© 2026 Spencer Fields</p></div>
+    <nav class="foot-col" aria-label="Wren"><h2>Wren</h2><ul><li><a href="apps.html">Aplikasi</a></li><li><a href="support.html">Dukungan</a></li><li><a href="privacy.html">Privasi</a></li><li><a href="android-privacy.html">Privasi untuk Android</a></li><li><a href="terms.html">Ketentuan</a></li><li><a href="https://github.com/sgf36/wren">Sumber di GitHub</a></li></ul></nav>
+    <nav class="foot-col" aria-label="Dapatkan aplikasinya"><h2>Dapatkan aplikasinya</h2><ul><li data-foot-store="apple"><a href="https://apps.apple.com/app/apple-store/id6802053382?pt=129201947&amp;ct=site-wren-footer&amp;mt=8">App Store</a></li><li data-foot-store="play"><a href="https://play.google.com/store/apps/details?id=com.spencerfields.littlebird&amp;referrer=utm_source%3Dwren-site%26utm_medium%3Dweb%26utm_campaign%3Dsite-wren-footer">Google Play</a></li></ul></nav>
+    <nav class="foot-col" aria-label="Juga dibuat di sini"><h2>Juga dibuat di sini</h2><ul data-sf-apps><li><a href="https://easy-post.spencerfields.com/?utm_source=wren.spencerfields.com&amp;utm_medium=footer&amp;utm_campaign=sf-apps-footer">Easy-Post</a></li><li><a href="https://ivemoved.spencerfields.com/?utm_source=wren.spencerfields.com&amp;utm_medium=footer&amp;utm_campaign=sf-apps-footer">I&#x27;ve Moved</a></li><li><a href="https://dawnlist.spencerfields.com/?utm_source=wren.spencerfields.com&amp;utm_medium=footer&amp;utm_campaign=sf-apps-footer">Dawnlist</a></li></ul></nav>
+  </footer>
 
 
 
@@ -501,7 +499,9 @@
 
 
 
+<script src="../store-status.js?v=20261222" defer></script>
 <script src="../analytics.js" defer></script>
+<script src="https://software.spencerfields.com/apps-footer.php" defer></script>
 
 
 

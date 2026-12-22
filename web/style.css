@@ -283,3 +283,46 @@ footer {
 .get-app { margin: 1.6rem 0 0; }
 .get-app a { display: inline-block; line-height: 0; }
 .get-app .badge { height: 44px; width: auto; display: block; }
+
+/* ── store status and footer (22 Dec 2026) ───────────────────────────── */
+/* Store cards filled by store-status.js from /store-status.php: each card
+   shows the store's live version, or "Not listed yet" with its badge dimmed.
+   Both badges are 44px tall, matching .get-app .badge above. */
+.get-app .label { margin-bottom: .7rem; }
+.store-grid { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; }
+.store-card { display: flex; flex-direction: column; gap: .3rem; min-width: 9.5rem; }
+.store-card .store-badge { order: -1; display: inline-block; line-height: 0; align-self: flex-start; margin-bottom: .2rem; }
+.store-card .store-badge img { height: 44px; width: auto; display: block; }
+.store-card .store-name { margin: 0; font-size: .9rem; color: var(--text); }
+.store-card .store-meta {
+  margin: 0; min-height: 1.3em; font-size: .72rem; letter-spacing: .06em; color: var(--muted);
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+.store-card.is-listed .store-meta { color: var(--gold); }
+.store-card.is-unlisted .store-badge img { opacity: .45; }
+.store-badge[aria-disabled="true"] { cursor: default; }
+a.store-badge:hover img, a.store-badge:focus-visible img { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 8px; }
+
+/* Four columns, shared in layout (not content) by every spencerfields.com app
+   site; the last column's list is refreshed by software.spencerfields.com. */
+footer.site-foot {
+  display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 1.75rem 2.25rem;
+  padding-block: 1.75rem 2.5rem;
+}
+.foot-col h2 {
+  margin: 0 0 .7rem; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: .68rem; font-weight: 400; letter-spacing: .13em; text-transform: uppercase; color: var(--clay);
+}
+.foot-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.foot-col a { color: var(--text); text-decoration: none; }
+.foot-col a:hover, .foot-col a:focus-visible { color: var(--gold); text-decoration: underline; }
+.foot-brand p { margin: 0 0 .6rem; line-height: 1.5; }
+.foot-brand .foot-name { color: var(--text); font-family: Georgia, "Iowan Old Style", serif; font-size: 1.15rem; }
+.foot-unlisted { color: var(--muted); }
+@media (max-width: 60rem) {
+  footer.site-foot { grid-template-columns: 1fr 1fr; }
+  .foot-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 34rem) {
+  footer.site-foot { grid-template-columns: 1fr; }
+}
