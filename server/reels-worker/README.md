@@ -55,6 +55,28 @@ or run each statement in `schema.sql` with `--command`.
 
 There is no global wrangler here. Use `npx wrangler`.
 
+## Retention
+
+A daily cron (`17 3 * * *` UTC, `[triggers]` in `wrangler.toml`) runs the
+`scheduled` handler, which deletes in one D1 batch:
+
+- `usage` rows older than thirty days, **except** `free:` identities. Thirty
+  days is the longest window any check reads (`quotaState` for purchases and
+  comp codes; `globalUsage` reads one day). Free rows are kept because the free
+  allowance is a lifetime count: deleting one gives the sample back.
+- `verifications` rows whose `verified_at` is older than thirty days. Nothing
+  reads that table to grant access, so a deleted row only means the next paid
+  read re-verifies and writes it again. No purchase is lost.
+
+If a longer quota window is ever added, `RETENTION_SECONDS` in `src/index.js`
+must grow with it, or the purge hands quota back.
+
+**When this first deploys, update both privacy pages** (`web/privacy.html`,
+`web/android-privacy.html` and all their translations) to state the thirty-day
+retention for purchase usage records and that free-sample records are kept for
+as long as the allowance needs them. Until it deploys, the pages must not claim
+it.
+
 ## Tests
 
     npm test

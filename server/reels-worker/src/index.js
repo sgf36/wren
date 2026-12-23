@@ -792,6 +792,64 @@ export async function globalUsage(env, db, now = Date.now()) {
   return { used, limit, exhausted: used >= limit };
 }
 
+/* -------------------------------------------------------------- retention */
+
+/**
+ * How long a purchase-backed row is kept: the longest window anything reads.
+ *
+ * `quotaState` reads thirty days for a purchase or comp identity and
+ * `globalUsage` reads one, so a paid `usage` row older than thirty days can
+ * never change an answer again -- keeping it is holding data for nothing.
+ * If a longer window is ever added, this has to grow with it, or the purge
+ * starts handing quota back.
+ *
+ * Free rows are excluded outright. The free allowance is a lifetime count
+ * (`since = 0` in quotaState), so deleting a `free:` row gives that Apple
+ * Account or device its sample again.
+ */
+export const RETENTION_SECONDS = THIRTY_DAYS;
+
+/**
+ * The purge as plain SQL and arguments, so the tests can run exactly what
+ * production runs.
+ *
+ * `substr(...) <> 'free:'` rather than `NOT LIKE 'free:%'`: LIKE is
+ * case-insensitive in SQLite, and isFree() is a case-sensitive startsWith. The
+ * two must agree on what counts as free.
+ *
+ * `verifications` is only ever written (an upsert on each successful paid
+ * read); nothing reads it to grant or refuse anything -- entitlement is checked
+ * against the store, or the comp signature, on every request. A row not
+ * refreshed in thirty days therefore belongs to somebody who has not used the
+ * feature in thirty days, and deleting it loses no purchase: their next read
+ * re-verifies and writes it again.
+ */
+export function purgeStatements(now = Date.now()) {
+  const cutoff = Math.floor(now / 1000) - RETENTION_SECONDS;
+  return [
+    {
+      sql: "DELETE FROM usage WHERE ts < ?1 AND substr(auth_key, 1, 5) <> 'free:'",
+      args: [cutoff],
+    },
+    {
+      sql: 'DELETE FROM verifications WHERE verified_at < ?1',
+      args: [cutoff],
+    },
+  ];
+}
+
+/** Runs the purge as one D1 batch, so it is all or nothing. */
+export async function purgeExpired(db, now = Date.now()) {
+  const stmts = purgeStatements(now).map(
+    ({ sql, args }) => db.prepare(sql).bind(...args),
+  );
+  const results = await db.batch(stmts);
+  return {
+    usage: Number(results?.[0]?.meta?.changes || 0),
+    verifications: Number(results?.[1]?.meta?.changes || 0),
+  };
+}
+
 /* -------------------------------------------------------------- the model */
 
 /**
@@ -1433,5 +1491,14 @@ export default {
     }
 
     return json({ error: 'not_found' }, 404);
+  },
+
+  // Daily, from `[triggers] crons` in wrangler.toml. See purgeStatements.
+  async scheduled(controller, env, ctx) {
+    ctx.waitUntil(
+      purgeExpired(env.DB, controller.scheduledTime)
+        .then((n) => console.log(`retention purge: usage ${n.usage}, verifications ${n.verifications}`))
+        .catch(() => console.error('retention purge failed')),
+    );
   },
 };
