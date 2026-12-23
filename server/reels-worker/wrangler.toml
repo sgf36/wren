@@ -176,6 +176,15 @@ VERTEX_LOCATION = "global"
 #     genuinely oversized reel is what settles it.
 VERTEX_GCS_BUCKET = "wren-reels-tmp"
 
+# Daily retention purge (the `scheduled` handler in src/index.js): deletes paid
+# and comp `usage` rows older than thirty days -- the longest window any quota
+# check reads -- and `verifications` rows not refreshed in thirty days. `free:`
+# usage rows are kept, because the free allowance counts over all time. 03:17
+# UTC, off the hour so it does not queue behind everybody else's midnight cron.
+# When this first deploys, the two privacy pages must be updated to say so.
+[triggers]
+crons = ["17 3 * * *"]
+
 [[d1_databases]]
 binding = "DB"
 database_name = "wren-reels"
