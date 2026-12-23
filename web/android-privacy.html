@@ -144,7 +144,7 @@
 
 
 
-    <p class="updated">Last updated 22 December 2026</p>
+    <p class="updated">Last updated 23 December 2026</p>
 
 
 
@@ -164,7 +164,7 @@
 
 
 
-    <p><strong>The app</strong> has no accounts, and includes neither Meta's nor TikTok's software. Your screenshots and any file you import are read on your phone and are never uploaded. Two things reach a server Wren runs, and only when you ask: a complimentary access code, if you were given one and enter it; and the link to a reel or post, if you share one for Wren to read. That post is fetched and read for Wren by the outside services named below, and then discarded — nothing about it is kept, not the video, not the words, not the place names. What is kept is a record that your purchase, or this phone's free allowance, was used: an identifier for that purchase or a one-way fingerprint of the phone, and the time, with nothing that names you. The app also counts, anonymously, which steps people reach, with nothing that identifies you or your phone.</p>
+    <p><strong>The app</strong> has no accounts, and includes neither Meta's nor TikTok's software. Your screenshots and any file you import are read on your phone and are never uploaded. Two things reach a server Wren runs, and only when you ask: a complimentary access code, if you were given one and enter it; and the link to a reel or post, if you share one for Wren to read. That post is fetched and read for Wren by the outside services named below, and then discarded — nothing about it is kept, not the video, not the words, not the place names. What is kept is a record that your purchase, or this phone's free allowance, was used: an identifier for that purchase or a one-way fingerprint of the phone, and the time, with nothing that names you. For a purchase or a code, that record is deleted after 30 days. The app also counts, anonymously, which steps people reach, with nothing that identifies you or your phone.</p>
 
 
 
@@ -199,7 +199,7 @@
 
     <h2>What Wren collects</h2>
 
-    <p>Very little, and only what you ask for. Two things reach a server Wren runs, each of them only when you choose it: entering a complimentary code sends that code and a random identifier for this installation, and sharing a reel or a post sends its link along with proof that you bought the feature, and an identifier for that purchase is kept to count how many posts it has read. If you have not bought it, the first three posts you share are read free: to allow that, three per phone, Wren sends a one-way fingerprint of your phone's Android ID (a number Android gives each app, which does not change when you reinstall) and Google's confirmation that the request comes from the genuine Wren app. Only the fingerprint is kept, with the time of each free read, and only to count this phone's free reads. None of this is ever used for advertising or joined to anything else. Nothing else about you is collected, stored or shared. No account, no sign-in, no analytics that identify you, no advertising identifier, no crash reporting.</p>
+    <p>Very little, and only what you ask for. Two things reach a server Wren runs, each of them only when you choose it: entering a complimentary code sends that code and a random identifier for this installation, and sharing a reel or a post sends its link along with proof that you bought the feature, and an identifier for that purchase is kept to count how many posts it has read. For a purchase or a code, that record is deleted after 30 days. If you have not bought it, the first three posts you share are read free: to allow that, three per phone, Wren sends a one-way fingerprint of your phone's Android ID (a number Android gives each app, which does not change when you reinstall) and Google's confirmation that the request comes from the genuine Wren app. Only the fingerprint is kept, with the time of each free read, and only to count this phone's free reads. None of this is ever used for advertising or joined to anything else. Nothing else about you is collected, stored or shared. No account, no sign-in, no analytics that identify you, no advertising identifier, no crash reporting.</p>
 
     <p>Separately, the app sends anonymous counts of the steps people reach, described under <em>Anonymous usage counts</em>; they carry nothing that identifies you or your phone. Apart from those, if you do neither, Wren never contacts a server of its own at all.</p>
 
@@ -290,7 +290,7 @@
     phone then looks those names up exactly as it looks up a name read off a
     screenshot.</p>
 
-    <p>Each post read writes one row: the purchase token or code it was read under — or, for a free read, the phone's fingerprint — and the time. It says nothing about what was read. For a purchase, one more row records which product it is and when Google last confirmed it, so that Google need not be asked again for every post. The allowance exists because each reading costs money to serve, and counting it is the only reason anything is kept at all. These rows are not deleted on a schedule.</p>
+    <p>Each post read writes one row: the purchase token or code it was read under — or, for a free read, the phone's fingerprint — and the time. It says nothing about what was read. For a purchase, one more row records which product it is and when Google last confirmed it, so that Google need not be asked again for every post. The allowance exists because each reading costs money to serve, and counting it is the only reason anything is kept at all. Rows for a purchase or a code are deleted 30 days after the read, and the product row 30 days after Google last confirmed it. Rows for free reads are not deleted on a schedule, because the free reads never refill.</p>
 
     <p>Other companies are involved in that moment, and none of them is told who you are. Cloudflare runs the server, at wren-reels.sgf36.workers.dev, as a data processor. A service called ScrapeCreators looks up an Instagram or TikTok post on the platform it is on — its caption, and where its video or pictures are — and supplies a YouTube video's transcript; it may hold its own copy of what it fetched for a short time, so that the same public post is not fetched twice. When the caption is not enough, the server downloads the video or pictures itself. A YouTube video's title and description come from Google's YouTube Data API. Google's Vertex AI runs the model that reads the post; a video too large to send in one request is put in Google Cloud Storage for that reading and deleted as soon as it is done. Google states that data sent to Vertex AI is not used to train its models. The one exception to the paragraph above: if a post cannot be fetched or read, its address may be written to the server's error log, which is kept for a limited period under Cloudflare's own retention. How long each of these companies keeps anything is set by its own policy, not this one. Wren is not affiliated with Instagram, TikTok or YouTube, and only ever asks for a post you have chosen to share.</p>
 
@@ -370,7 +370,7 @@
 
 
 
-    <p>Wren holds very little, and none of it carries your name, your email address or anything else that says who you are. If you entered a complimentary code, it holds the code and the random identifier that came with it, kept so the code cannot be used again. If you have had a post read, it holds the Google Play purchase token or code it was read under — or, for a free read, this phone's fingerprint — with the time of each read and, for a purchase, which product it is and when it was last confirmed. None of these is deleted on a schedule. Write to the address above and they will be deleted, or sent to you, within one month; because they carry nothing that names you, Wren may need to ask you for details that let it find yours. Deleting a code record releases the code for someone else.</p>
+    <p>Wren holds very little, and none of it carries your name, your email address or anything else that says who you are. If you entered a complimentary code, it holds the code and the random identifier that came with it, kept so the code cannot be used again. If you have had a post read, it holds the Google Play purchase token or code it was read under — or, for a free read, this phone's fingerprint — with the time of each read and, for a purchase, which product it is and when it was last confirmed. Those for a purchase or a code are deleted 30 days after each read, and the product record 30 days after it was last confirmed; the code record and the free-read records are not deleted on a schedule. Write to the address above and they will be deleted, or sent to you, within one month; because they carry nothing that names you, Wren may need to ask you for details that let it find yours. Deleting a code record releases the code for someone else.</p>
 
 
 

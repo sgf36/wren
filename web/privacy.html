@@ -144,7 +144,7 @@
 
 
 
-    <p class="updated">Last updated 22 December 2026</p>
+    <p class="updated">Last updated 23 December 2026</p>
 
 
 
@@ -164,7 +164,7 @@
 
 
 
-    <p><strong>The app</strong> has no accounts. On iPhone it uses Meta's and TikTok's software to learn whether Wren's adverts lead to downloads and purchases — in the United Kingdom and Europe only if you allow tracking — and your answer changes nothing in the app. Your screenshots and any file you import are read on your phone and are never uploaded. Two things reach a server Wren runs, and only when you ask: a complimentary access code, if you were given one and enter it; and the link to a reel or post, if you share one for Wren to read. That post is fetched and read for Wren by the outside services named below, and then discarded — nothing about it is kept, not the video, not the words, not the place names. What is kept is a record that your purchase, or your free allowance, was used: an identifier for that purchase or for your download of Wren, and the time, with nothing that names you. The app also counts, anonymously, which steps people reach — opening it, importing places, seeing a purchase sheet, buying — with nothing that identifies you or your phone.</p>
+    <p><strong>The app</strong> has no accounts. On iPhone it uses Meta's and TikTok's software to learn whether Wren's adverts lead to downloads and purchases — in the United Kingdom and Europe only if you allow tracking — and your answer changes nothing in the app. Your screenshots and any file you import are read on your phone and are never uploaded. Two things reach a server Wren runs, and only when you ask: a complimentary access code, if you were given one and enter it; and the link to a reel or post, if you share one for Wren to read. That post is fetched and read for Wren by the outside services named below, and then discarded — nothing about it is kept, not the video, not the words, not the place names. What is kept is a record that your purchase, or your free allowance, was used: an identifier for that purchase or for your download of Wren, and the time, with nothing that names you. For a purchase or a code, that record is deleted after 30 days. The app also counts, anonymously, which steps people reach — opening it, importing places, seeing a purchase sheet, buying — with nothing that identifies you or your phone.</p>
     <p><strong>This website</strong> is a separate matter: it uses Google Analytics and Microsoft Clarity, and only if you accept the notice on your first visit. Declining sets no cookies.</p>
     <p>Wren for Android, from Google Play, has its own page: <a href="android-privacy.html">Privacy for Android</a>.</p>
 
@@ -210,7 +210,7 @@
 
 
 
-    <p>There are three exceptions. On iPhone, <strong>Meta's and TikTok's software report app installs, app openings and App Store purchases to those companies</strong>, so that Wren can tell whether its adverts work; this is described in full under <em>Advertising measurement</em>. On any device, a <strong>random identifier for your device</strong> is sent if you enter a complimentary code. And if you share a reel or post for Wren to read, <strong>an identifier for your purchase</strong> — or, for a free read, the identifier Apple gives your download of Wren — is sent and kept, so that the posts read can be counted; see <em>A reel or post you share</em>. This page and Wren's App Store privacy label are meant to say the same thing.</p>
+    <p>There are three exceptions. On iPhone, <strong>Meta's and TikTok's software report app installs, app openings and App Store purchases to those companies</strong>, so that Wren can tell whether its adverts work; this is described in full under <em>Advertising measurement</em>. On any device, a <strong>random identifier for your device</strong> is sent if you enter a complimentary code. And if you share a reel or post for Wren to read, <strong>an identifier for your purchase</strong> — or, for a free read, the identifier Apple gives your download of Wren — is sent and kept, so that the posts read can be counted; see <em>A reel or post you share</em>. For a purchase or a code, that record is deleted after 30 days. This page and Wren's App Store privacy label are meant to say the same thing.</p>
 
     <p>Separately, the app sends <strong>anonymous counts of the steps people reach</strong>, described under <em>Anonymous usage counts</em>. They carry nothing that identifies you or your phone, and the label declares them too.</p>
 
@@ -292,7 +292,7 @@
 
     <p>The server — a Cloudflare Worker in the developer's own account — fetches that post, has a language model read the place names out of its caption or its pictures, sends the <em>names</em> back to your phone, and discards the rest. <strong>Nothing about the post is stored: not the address, not the video or images, not the caption, not the names it found.</strong> Your phone then looks those names up the same way it looks up a name read off a screenshot.</p>
 
-    <p>Each post read writes one row: the identifier of the purchase or code it was read under — or, for a free read, the download identifier above — and the time. It says nothing about what was read. For a purchase, one more row records which product it is and when it was last checked, so that it need not be checked again for every post. The allowance exists because each reading costs money to serve, and counting it is the only reason anything is kept at all. These rows are not deleted on a schedule.</p>
+    <p>Each post read writes one row: the identifier of the purchase or code it was read under — or, for a free read, the download identifier above — and the time. It says nothing about what was read. For a purchase, one more row records which product it is and when it was last checked, so that it need not be checked again for every post. The allowance exists because each reading costs money to serve, and counting it is the only reason anything is kept at all. Rows for a purchase or a code are deleted 30 days after the read, and the product row 30 days after it was last checked. Rows for free reads are not deleted on a schedule, because the free reads never refill.</p>
 
     <p>Other companies are involved in that moment, and none of them is told who you are. Cloudflare runs the server, at wren-reels.sgf36.workers.dev, as a data processor. A service called ScrapeCreators looks up an Instagram or TikTok post on the platform it is on — its caption, and where its video or pictures are — and supplies a YouTube video's transcript; it may hold its own copy of what it fetched for a short time, so that the same public post is not fetched twice. When the caption is not enough, the server downloads the video or pictures itself. A YouTube video's title and description come from Google's YouTube Data API. Google's Vertex AI runs the model that reads the post; a video too large to send in one request is put in Google Cloud Storage for that reading and deleted as soon as it is done. Google states that data sent to Vertex AI is not used to train its models. The one exception to the paragraph above: if a post cannot be fetched or read, its address may be written to the server's error log, which is kept for a limited period under Cloudflare's own retention. How long each of these companies keeps anything is set by its own policy, not this one. Wren is not affiliated with Instagram, TikTok or YouTube, and only ever asks for a post you have chosen to share.</p>
 
@@ -526,7 +526,7 @@
           <tr>
             <td>The link to a reel or post you share, and proof that it may be read: a purchase receipt, a code, or Apple's signed record of your download</td>
             <td>Wren's reel server</td>
-            <td>Only if you share one. The post is fetched and read, and the place names come back; an identifier for the purchase or download is kept to count the allowance. See <em>A reel or post you share</em> above.</td>
+            <td>Only if you share one. The post is fetched and read, and the place names come back; an identifier for the purchase or download is kept to count the allowance. For a purchase or a code, that record is deleted after 30 days. See <em>A reel or post you share</em> above.</td>
           </tr>
           <tr>
             <td>Which steps you reach (for example, that a purchase sheet was shown), with the kind of phone, the app version and its language</td>
@@ -684,7 +684,7 @@
 
 
 
-    <p>Wren itself holds very little, and none of it carries your name, your email address or anything else that says who you are. If you entered a complimentary code, it holds the code and the random device identifier that came with it, kept so the code cannot be used again. If you have had a post read, it holds the identifier of the App Store purchase or code it was read under — or, for a free read, of your download of Wren — with the time of each read and, for a purchase, which product it is and when it was last checked. None of these is deleted on a schedule. Write to the address above and they will be deleted, or sent to you, within one month; because they carry nothing that names you, Wren may need to ask you for details that let it find yours. Deleting a code record releases the code for someone else.</p>
+    <p>Wren itself holds very little, and none of it carries your name, your email address or anything else that says who you are. If you entered a complimentary code, it holds the code and the random device identifier that came with it, kept so the code cannot be used again. If you have had a post read, it holds the identifier of the App Store purchase or code it was read under — or, for a free read, of your download of Wren — with the time of each read and, for a purchase, which product it is and when it was last checked. Those for a purchase or a code are deleted 30 days after each read, and the product record 30 days after it was last checked; the code record and the free-read records are not deleted on a schedule. Write to the address above and they will be deleted, or sent to you, within one month; because they carry nothing that names you, Wren may need to ask you for details that let it find yours. Deleting a code record releases the code for someone else.</p>
 
 
 
