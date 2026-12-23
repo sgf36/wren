@@ -161,7 +161,7 @@
 
 
     <p><strong>Diese Website</strong> ist eine separate Angelegenheit: Sie verwendet Google Analytics und Microsoft Clarity, und nur dann, wenn Sie den Hinweis bei Ihrem ersten Besuch akzeptieren. Wenn Sie ablehnen, werden keine Cookies gesetzt.</p>
-    <p>Wren für iPhone und iPad, aus dem App Store, wird auf einer eigenen Seite behandelt: <a href="privacy.html">Datenschutz</a>.</p>
+    <p>Wren für iPhone (läuft auch auf dem iPad), aus dem App Store, wird auf einer eigenen Seite behandelt: <a href="privacy.html">Datenschutz</a>.</p>
 
 
 
@@ -246,7 +246,7 @@
 
     <p><strong>Gesendet werden der Link und ein Nachweis, dass Sie die Funktion gekauft haben.</strong> Sonst nichts – kein Name, keine E-Mail-Adresse, kein Standort, kein Screenshot und keine Kennung für Sie. Unter Android ist dieser Nachweis das Kauf-Token, das Google Play für den Kauf ausgestellt hat und das der Server bei Google überprüft; ein Gutscheincode funktioniert an dessen Stelle ebenso.</p>
 
-    <p><strong>Falls Sie die App nicht gekauft haben, werden die ersten drei Beiträge pro Telefon kostenlos gelesen.</strong> Anstelle eines Kaufs sendet die App einen Einweg-Fingerabdruck (SHA-256) der Android-ID des Telefons sowie ein Play-Integrity-Token, das der Server von Google prüfen lässt, um zu bestätigen, dass die Anfrage von einer über Google Play installierten Wren-App auf einem echten Gerät stammt. Der Fingerabdruck wird zusammen mit diesem einen Lesevorgang gespeichert, damit dem Telefon kein zweiter gewährt wird; die Android-ID selbst verlässt das Telefon nie. Wo Google dies anbietet, kann der Server zudem eine Markierung setzen, die Google für dieses Telefon vorhält, damit die kostenlosen Lesevorgänge nach einem Zurücksetzen auf Werkseinstellungen nicht erneut gewährt werden.</p>
+    <p><strong>Falls Sie die App nicht gekauft haben, werden die ersten drei Beiträge pro Telefon kostenlos gelesen.</strong> Anstelle eines Kaufs sendet die App einen Einweg-Fingerabdruck (SHA-256) der Android ID des Telefons sowie ein Play-Integrity-Token, das der Server von Google prüfen lässt, um zu bestätigen, dass die Anfrage von einer über Google Play installierten Wren-App auf einem echten Gerät stammt. Der Fingerabdruck wird zusammen mit diesem einen Lesevorgang gespeichert, damit dem Telefon kein zweiter gewährt wird; die Android ID selbst verlässt das Telefon nie. Wo Google dies anbietet, kann der Server zudem eine Markierung setzen, die Google für dieses Telefon vorhält, damit die kostenlosen Lesevorgänge nach einem Zurücksetzen auf Werkseinstellungen nicht erneut gewährt werden.</p>
 
     <p>Der Server – ein vom Entwickler betriebener Cloudflare Worker – ruft diesen Beitrag ab, lässt ein Sprachmodell die Ortsnamen aus dessen Bildunterschrift oder Bildern herauslesen, sendet die <em>Namen</em> zurück an Ihr Telefon und verwirft den Rest. <strong>Nichts zum Beitrag wird gespeichert: weder die Adresse, noch das Video oder die Bilder, noch die Bildunterschrift, noch die gefundenen Namen.</strong> Ihr Telefon sucht diese Namen anschließend genauso nach, wie es einen von einem Screenshot gelesenen Namen nachschlägt.</p>
 
